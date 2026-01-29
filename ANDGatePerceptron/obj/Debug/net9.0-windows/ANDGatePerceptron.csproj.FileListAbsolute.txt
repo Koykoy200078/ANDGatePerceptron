@@ -1,0 +1,16 @@
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\bin\Debug\net9.0-windows\ANDGatePerceptron.exe
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\bin\Debug\net9.0-windows\ANDGatePerceptron.deps.json
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\bin\Debug\net9.0-windows\ANDGatePerceptron.runtimeconfig.json
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\bin\Debug\net9.0-windows\ANDGatePerceptron.dll
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\bin\Debug\net9.0-windows\ANDGatePerceptron.pdb
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.Form1.resources
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.csproj.GenerateResource.cache
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.AssemblyInfoInputs.cache
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.AssemblyInfo.cs
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.csproj.CoreCompileInputs.cache
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.dll
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\refint\ANDGatePerceptron.dll
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.pdb
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ANDGatePerceptron.genruntimeconfig.cache
+D:\Projects\ANDGatePerceptron\ANDGatePerceptron\obj\Debug\net9.0-windows\ref\ANDGatePerceptron.dll

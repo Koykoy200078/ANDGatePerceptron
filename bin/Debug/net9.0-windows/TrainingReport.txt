@@ -1,0 +1,6 @@
+=== Perceptron Training Report ===
+Date: 5/7/2025 5:02:23 PM
+Learning Rate: 0.2
+Final Bias: 0.2
+Final Weights: w0 = 0.2, w1 = 0.2
+===================================
